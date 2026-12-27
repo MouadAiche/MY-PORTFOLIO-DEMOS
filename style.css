@@ -1285,364 +1285,499 @@ body {
 
 
 
-/* ==============================
-   CONTACT SECTION
-============================== */
 
-.contact {
-    background: #111111;
-    padding: 110px 8%;
+/* =========================================
+   VELOCE — PRIVATE ATELIER CONTACT
+========================================= */
+
+.atelier {
+    background: #111110;
+    padding: 100px 8% 80px;
+    overflow: hidden;
+    position: relative;
 }
 
-.contact-container {
-    max-width: 1400px;
+.atelier-container {
+    max-width: 1450px;
     margin: auto;
 }
 
-/* HEADER */
+/* TOP LINE */
 
-.contact-header {
-    max-width: 700px;
-    margin-bottom: 65px;
+.atelier-top {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
-.contact-header h2 {
-    color: #fff;
-    font-size: clamp(42px, 5vw, 68px);
-    font-weight: 800;
-    line-height: 1.1;
-    letter-spacing: -3px;
+.atelier-top span {
+    color: #89857d;
+    font-size: 9px;
+    letter-spacing: 2px;
 }
 
-.contact-header h2 span {
-    display: block;
+/* HEADING */
+
+.atelier-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 40px;
+    padding: 75px 0 65px;
+}
+
+.atelier-eyebrow {
     color: #c7a56b;
+    font-size: 9px;
+    letter-spacing: 4px;
+    display: block;
+    margin-bottom: 25px;
 }
 
-.contact-header>p {
-    color: #999;
-    font-size: 13px;
+.atelier-heading h2 {
+    color: #f1eee8;
+    font-size: clamp(43px, 6vw, 83px);
+    line-height: 1.03;
+    font-weight: 700;
+    letter-spacing: -4px;
+}
+
+.atelier-heading h2 span {
+    display: block;
+}
+
+.atelier-heading h2 i {
+    color: #c7a56b;
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+.atelier-heading-note {
+    max-width: 180px;
+    flex-shrink: 0;
+    padding-bottom: 8px;
+}
+
+.note-number {
+    color: #c7a56b;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.atelier-heading-note p {
+    color: #888;
+    font-size: 11px;
     line-height: 1.9;
-    margin-top: 20px;
-    max-width: 460px;
+    margin-top: 15px;
 }
 
 /* MAIN LAYOUT */
 
-.contact-content {
+.atelier-main {
     display: grid;
-    grid-template-columns: 0.85fr 1.15fr;
-    gap: 80px;
-    align-items: start;
+    grid-template-columns: 1.1fr 0.9fr;
+    min-height: 600px;
+    background: #191918;
+    border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-/* LEFT INFORMATION */
+/* VISUAL SIDE */
 
-.contact-info {
-    padding: 35px 0;
+.atelier-visual {
+    position: relative;
+    min-height: 600px;
+    overflow: hidden;
 }
 
-.contact-info-heading h3 {
+.atelier-visual img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1s ease;
+}
+
+.atelier-visual:hover img {
+    transform: scale(1.05);
+}
+
+.atelier-image-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(0deg,
+            rgba(0, 0, 0, 0.88) 0%,
+            rgba(0, 0, 0, 0.15) 70%);
+}
+
+.atelier-image-text {
+    position: absolute;
+    left: 45px;
+    bottom: 95px;
+}
+
+.atelier-image-text>span {
+    color: #c7a56b;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.atelier-image-text h3 {
     color: #fff;
-    font-size: 18px;
+    font-size: clamp(35px, 4vw, 55px);
     font-weight: 700;
-    letter-spacing: 1px;
-    line-height: 1.6;
-}
-
-.contact-info-heading p {
-    color: #999;
-    font-size: 12px;
-    line-height: 2;
-    margin-top: 15px;
-    max-width: 400px;
-}
-
-/* CONTACT DETAILS */
-
-.contact-details {
-    margin-top: 50px;
-    display: flex;
-    flex-direction: column;
-    gap: 35px;
-}
-
-.contact-item {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-
-.contact-icon {
-    width: 48px;
-    height: 48px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border: 1px solid rgba(199, 165, 107, 0.4);
-    color: #c7a56b;
-    font-size: 20px;
-}
-
-.contact-item div {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.contact-item div>span {
-    color: #777;
-    font-size: 9px;
-    letter-spacing: 2px;
-}
-
-.contact-item a,
-.contact-item p {
-    color: #fff;
-    font-size: 13px;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.contact-item a:hover {
-    color: #c7a56b;
-}
-
-/* SOCIAL LINKS */
-
-.contact-socials {
-    margin-top: 65px;
-    padding-top: 25px;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.contact-socials>span {
-    color: #777;
-    font-size: 9px;
-    letter-spacing: 2px;
-}
-
-.contact-socials div {
-    display: flex;
-    gap: 12px;
+    line-height: 1.12;
+    letter-spacing: -2px;
     margin-top: 20px;
 }
 
-.contact-socials a {
-    width: 38px;
-    height: 38px;
+.atelier-image-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 45px;
+    right: 45px;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    color: #fff;
-    text-decoration: none;
-    font-size: 10px;
-    font-weight: 600;
-
-    transition: 0.3s;
-}
-
-.contact-socials a:hover {
-    background: #c7a56b;
-    border-color: #c7a56b;
-    color: #101010;
-}
-
-/* FORM CONTAINER */
-
-.contact-form-wrapper {
-    background: #191919;
-    padding: 40px;
-    border: 1px solid rgba(255, 255, 255, 0.07);
-}
-
-.form-heading {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    gap: 15px;
 
-    padding-bottom: 25px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    margin-bottom: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 15px;
 }
 
-.form-heading h3 {
-    color: #fff;
-    font-size: 16px;
-}
-
-.form-heading span {
-    color: #c7a56b;
+.atelier-image-bottom span {
+    color: #ddd;
     font-size: 8px;
-    letter-spacing: 1px;
+    letter-spacing: 2px;
 }
 
-/* FORM FIELDS */
+/* FORM SIDE */
 
-.contact-form {
+.atelier-form-area {
+    padding: 45px;
     display: flex;
     flex-direction: column;
-    gap: 25px;
 }
 
-.form-row {
+.atelier-form-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.atelier-form-header span {
+    color: #c7a56b;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+.atelier-form-header span:last-child {
+    color: #777;
+}
+
+.atelier-form-area>h3 {
+    color: #f1eee8;
+    font-family: Georgia, serif;
+    font-size: 31px;
+    font-weight: 400;
+    margin-top: 35px;
+}
+
+.atelier-form-description {
+    color: #888;
+    font-size: 11px;
+    line-height: 1.9;
+    margin-top: 12px;
+}
+
+/* FORM */
+
+.atelier-form {
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
+    margin-top: 35px;
+}
+
+.atelier-input-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
 }
 
-.form-group {
+.atelier-field {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.atelier-field label {
+    color: #c7a56b;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+}
+
+.atelier-field input,
+.atelier-field select,
+.atelier-field textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #45433e;
+    border-radius: 0;
+    outline: none;
+
+    padding: 12px 0;
+    color: #eee;
+
+    font-family: inherit;
+    font-size: 11px;
+
+    transition: border-color 0.3s ease;
+}
+
+.atelier-field input::placeholder,
+.atelier-field textarea::placeholder {
+    color: #666;
+}
+
+.atelier-field select {
+    color: #999;
+    cursor: pointer;
+}
+
+.atelier-field select option {
+    background: #191918;
+    color: #fff;
+}
+
+.atelier-field textarea {
+    resize: vertical;
+    min-height: 65px;
+}
+
+.atelier-field input:focus,
+.atelier-field select:focus,
+.atelier-field textarea:focus {
+    border-color: #c7a56b;
+}
+
+/* SUBMIT */
+
+.atelier-submit {
+    width: 100%;
+    padding: 19px 22px;
+
+    background: #c7a56b;
+    border: 1px solid #c7a56b;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: #111;
+    font-family: inherit;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.atelier-submit:hover {
+    background: transparent;
+    color: #c7a56b;
+}
+
+.submit-arrow {
+    font-size: 17px;
+    transition: transform 0.3s ease;
+}
+
+.atelier-submit:hover .submit-arrow {
+    transform: translate(4px, -4px);
+}
+
+.atelier-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.atelier-status {
+    color: #c7a56b;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.atelier-status:empty {
+    display: none;
+}
+
+/* PRIVACY NOTE */
+
+.atelier-privacy {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+
+    color: #777;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.atelier-privacy span {
+    color: #c7a56b;
+    font-size: 14px;
+}
+
+/* BOTTOM RAIL */
+
+.atelier-bottom {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+
+    padding: 35px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.atelier-contact-item {
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
 
-.form-group label {
-    color: #aaa;
-    font-size: 9px;
-    font-weight: 600;
-    letter-spacing: 1.5px;
+.atelier-contact-item>span {
+    color: #777;
+    font-size: 8px;
+    letter-spacing: 2px;
 }
 
-.form-group input,
-.form-group select,
-.form-group textarea {
-    width: 100%;
-    padding: 15px;
-
-    background: #222;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    outline: none;
-
-    color: #fff;
-    font-family: inherit;
-    font-size: 12px;
-
-    transition: 0.3s;
+.atelier-contact-item a,
+.atelier-contact-item p {
+    color: #ddd;
+    font-size: 10px;
+    text-decoration: none;
+    transition: color 0.3s;
 }
 
-.form-group input::placeholder,
-.form-group textarea::placeholder {
-    color: #666;
-}
-
-.form-group select {
-    color: #999;
-    cursor: pointer;
-}
-
-.form-group select option {
-    background: #222;
-    color: #fff;
-}
-
-.form-group textarea {
-    resize: vertical;
-    min-height: 120px;
-}
-
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-    border-color: #c7a56b;
-}
-
-/* SUBMIT BUTTON */
-
-.contact-submit {
-    width: 100%;
-    padding: 18px;
-
-    background: #c7a56b;
-    border: none;
-
-    color: #101010;
-    font-family: inherit;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.contact-submit span {
-    margin-left: 12px;
-}
-
-.contact-submit:hover {
-    background: #fff;
-}
-
-.contact-submit:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
-}
-
-.form-status {
-    font-size: 12px;
-    line-height: 1.6;
+.atelier-contact-item a:hover {
     color: #c7a56b;
 }
 
-.form-status:empty {
-    display: none;
+.atelier-social div {
+    display: flex;
+    gap: 15px;
 }
 
-/* ==============================
+.atelier-social div a {
+    color: #c7a56b;
+    font-size: 10px;
+}
+
+/* =========================================
    RESPONSIVE
-============================== */
+========================================= */
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
 
-    .contact-content {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    .contact-info {
-        padding: 0;
-    }
-
-    .contact-details {
-        display: grid;
+    .atelier-main {
         grid-template-columns: 1fr 1fr;
     }
-}
 
-@media (max-width: 600px) {
-
-    .contact {
-        padding: 75px 6%;
+    .atelier-form-area {
+        padding: 30px;
     }
 
-    .contact-header h2 {
-        font-size: 43px;
+    .atelier-visual {
+        min-height: 650px;
+    }
+
+    .atelier-bottom {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 30px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .atelier {
+        padding: 75px 6% 55px;
+    }
+
+    .atelier-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 55px 0 40px;
+        gap: 25px;
+    }
+
+    .atelier-heading h2 {
+        font-size: clamp(40px, 10vw, 65px);
         letter-spacing: -2px;
     }
 
-    .contact-details {
+    .atelier-heading-note {
+        max-width: 260px;
+    }
+
+    .atelier-main {
         grid-template-columns: 1fr;
-        gap: 25px;
     }
 
-    .contact-form-wrapper {
-        padding: 25px 18px;
+    .atelier-visual {
+        min-height: 440px;
     }
 
-    .form-row {
+    .atelier-image-text {
+        left: 25px;
+        bottom: 75px;
+    }
+
+    .atelier-image-text h3 {
+        font-size: 42px;
+    }
+
+    .atelier-image-bottom {
+        left: 25px;
+        right: 25px;
+    }
+
+    .atelier-form-area {
+        padding: 30px 22px;
+    }
+
+    .atelier-form-area>h3 {
+        font-size: 27px;
+    }
+
+    .atelier-bottom {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 15px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .atelier-input-row {
         grid-template-columns: 1fr;
-        gap: 25px;
     }
 
-    .form-heading {
-        align-items: flex-start;
+    .atelier-form-header {
         flex-direction: column;
+    }
+
+    .atelier-visual {
+        min-height: 380px;
+    }
+
+    .atelier-image-text h3 {
+        font-size: 35px;
     }
 }

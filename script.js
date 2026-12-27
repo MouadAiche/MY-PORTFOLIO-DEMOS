@@ -257,39 +257,49 @@ renderVehicles();
 
 
 
-/* ==============================
-   CONTACT FORM
-============================== */
+
+/* =========================================
+   VELOCE — CONTACT FORM
+========================================= */
 
 const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
 
-contactForm.addEventListener("submit", (event) => {
+if (contactForm) {
 
-    event.preventDefault();
+    contactForm.addEventListener("submit", (event) => {
 
-    if (!contactForm.checkValidity()) {
-        contactForm.reportValidity();
-        return;
-    }
+        event.preventDefault();
 
-    const submitButton = contactForm.querySelector(
-        ".contact-submit"
-    );
+        if (!contactForm.checkValidity()) {
+            contactForm.reportValidity();
+            return;
+        }
 
-    submitButton.disabled = true;
-    submitButton.innerHTML = "MESSAGE RECEIVED ✓";
+        const submitButton =
+            contactForm.querySelector(".atelier-submit");
 
-    formStatus.textContent =
-        "Thank you! Your message has been validated successfully.";
+        submitButton.disabled = true;
 
-    contactForm.reset();
+        submitButton.querySelector("span:first-child")
+            .textContent = "MESSAGE RECEIVED";
 
-    setTimeout(() => {
+        formStatus.textContent =
+            "Thank you for contacting VELOCE. Your demo enquiry has been validated.";
 
-        submitButton.disabled = false;
-        submitButton.innerHTML = 'SEND MESSAGE <span>↗</span>';
+        contactForm.reset();
 
-    }, 3000);
+        setTimeout(() => {
 
-});
+            submitButton.disabled = false;
+
+            submitButton.querySelector("span:first-child")
+                .textContent = "REQUEST AN INTRODUCTION";
+
+            formStatus.textContent = "";
+
+        }, 4000);
+
+    });
+
+}
