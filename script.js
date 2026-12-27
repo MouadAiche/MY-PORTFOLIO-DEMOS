@@ -239,3 +239,57 @@ filterButtons.forEach(button => {
 ============================== */
 
 renderVehicles();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==============================
+   CONTACT FORM
+============================== */
+
+const contactForm = document.getElementById("contactForm");
+const formStatus = document.getElementById("formStatus");
+
+contactForm.addEventListener("submit", (event) => {
+
+    event.preventDefault();
+
+    if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+    }
+
+    const submitButton = contactForm.querySelector(
+        ".contact-submit"
+    );
+
+    submitButton.disabled = true;
+    submitButton.innerHTML = "MESSAGE RECEIVED ✓";
+
+    formStatus.textContent =
+        "Thank you! Your message has been validated successfully.";
+
+    contactForm.reset();
+
+    setTimeout(() => {
+
+        submitButton.disabled = false;
+        submitButton.innerHTML = 'SEND MESSAGE <span>↗</span>';
+
+    }, 3000);
+
+});
