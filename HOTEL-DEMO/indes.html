@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#faf4f0">
+
+    <title>ÉLORA — Boutique Hotel & Retreat</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+        <span class="announcement-star">✳</span>
+        <span>A LITTLE ESCAPE, A DIFFERENT WORLD</span>
+        <a href="#home">DISCOVER ÉLORA ↗</a>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <!-- LOGO -->
+            <a href="#home" class="brand">
+                <span class="brand-name">ÉLORA<span>.</span></span>
+                <span class="brand-subtitle">BOUTIQUE HOTEL & RETREAT</span>
+            </a>
+
+
+            <!-- NAVIGATION -->
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#hotel" class="nav-link">The Hotel</a>
+                <a href="#rooms" class="nav-link">Rooms & Suites</a>
+                <a href="#experiences" class="nav-link">Experiences</a>
+                <a href="#story" class="nav-link">Our Story</a>
+
+                <a href="#booking" class="mobile-book">
+                    Make a reservation <span>↗</span>
+                </a>
+
+            </div>
+
+
+            <!-- RIGHT SIDE -->
+            <div class="nav-right">
+
+                <div class="location">
+                    <span class="location-dot"></span>
+                    SOMEWHERE BEAUTIFUL
+                </div>
+
+                <a href="#booking" class="book-button">
+                    BOOK YOUR STAY
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+
+            <!-- MOBILE MENU -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HOME HERO -->
+    <main>
+
+        <section class="home-hero" id="home">
+
+            <!-- BACKGROUND -->
+            <div class="hero-image"></div>
+            <div class="hero-overlay"></div>
+
+
+            <!-- SIDE INFORMATION -->
+            <div class="hero-side-note">
+                <span>36° 43' N — 04° 25' W</span>
+                <span class="side-line"></span>
+                <span>THE MEDITERRANEAN WAY</span>
+            </div>
+
+
+            <!-- HERO CONTENT -->
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <div class="hero-kicker">
+                        <span class="kicker-star">✳</span>
+                        A WORLD AWAY FROM THE ORDINARY
+                    </div>
+
+                    <h1>
+                        Find your<br>
+                        <em>own kind</em> of<br>
+                        paradise.
+                    </h1>
+
+                    <p class="hero-description">
+                        A slower rhythm. Softer mornings. Beautifully
+                        unexpected moments. Welcome to your little
+                        corner of the Mediterranean.
+                    </p>
+
+
+                    <!-- BUTTONS -->
+                    <div class="hero-actions">
+
+                        <a href="#rooms" class="hero-primary">
+                            EXPLORE THE HOTEL
+                            <span>↗</span>
+                        </a>
+
+                        <a href="#story" class="hero-secondary">
+                            <span class="play-icon">↗</span>
+                            OUR STORY
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTTOM DETAILS -->
+                <div class="hero-bottom">
+
+                    <div class="hero-caption">
+                        <span class="caption-number">01 / 04</span>
+                        <span class="caption-divider"></span>
+                        <span>A PLACE TO FEEL ELSEWHERE</span>
+                    </div>
+
+                    <div class="hero-scroll">
+                        <span>SCROLL TO DISCOVER</span>
+                        <span class="scroll-arrow">↓</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- IMAGE SIGNATURE -->
+            <div class="image-label">
+                <span>ÉLORA</span>
+                <span>EST. 1986</span>
+            </div>
+
+
+            <!-- BOOKING PANEL -->
+            <div class="booking-wrapper" id="booking">
+
+                <div class="booking-intro">
+
+                    <span class="booking-icon">✳</span>
+
+                    <div>
+                        <span class="booking-small">YOUR NEXT CHAPTER</span>
+                        <h3>Plan your stay.</h3>
+                    </div>
+
+                </div>
+
+
+                <form class="booking-form" id="bookingForm">
+
+                    <div class="booking-field">
+                        <label for="checkin">CHECK IN</label>
+                        <input type="date" id="checkin" required>
+                    </div>
+
+                    <span class="field-divider"></span>
+
+                    <div class="booking-field">
+                        <label for="checkout">CHECK OUT</label>
+                        <input type="date" id="checkout" required>
+                    </div>
+
+                    <span class="field-divider"></span>
+
+                    <div class="booking-field guests-field">
+                        <label for="guests">GUESTS</label>
+
+                        <select id="guests">
+                            <option value="1">01 Guest</option>
+                            <option value="2" selected>02 Guests</option>
+                            <option value="3">03 Guests</option>
+                            <option value="4">04 Guests</option>
+                            <option value="5">05 Guests</option>
+                            <option value="6">06 Guests</option>
+                        </select>
+
+                    </div>
+
+                    <button type="submit" class="booking-submit">
+                        CHECK AVAILABILITY
+                        <span>↗</span>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT / THE ÉLORA EXPERIENCE -->
+
+        <section class="about-section" id="hotel">
+
+            <div class="about-container">
+
+                <!-- SECTION HEADER -->
+
+                <div class="about-top">
+
+                    <span class="section-index">01 — THE ÉLORA EXPERIENCE</span>
+
+                    <span class="about-top-right">
+                        MORE THAN A PLACE TO STAY
+                    </span>
+
+                </div>
+
+
+                <!-- EDITORIAL CONTENT -->
+
+                <div class="about-grid">
+
+                    <!-- LEFT CONTENT -->
+
+                    <div class="about-copy">
+
+                        <div class="about-eyebrow">
+                            <span></span>
+                            A DIFFERENT KIND OF ESCAPE
+                        </div>
+
+                        <h2>
+                            Not just a stay.<br>
+                            <em>A feeling.</em>
+                        </h2>
+
+                        <p class="about-lead">
+                            There are places you visit, and places
+                            that quietly become a part of you.
+                        </p>
+
+                        <p class="about-description">
+                            Hidden between the warmth of the Mediterranean
+                            and the beauty of slow living, ÉLORA was created
+                            for those who believe that the smallest moments
+                            often become the most unforgettable.
+                            <br><br>
+                            From the first morning light to the last glass
+                            of wine at sunset, every detail is an invitation
+                            to reconnect with what truly matters.
+                        </p>
+
+                        <a href="#story" class="about-link">
+                            <span>DISCOVER OUR STORY</span>
+                            <span class="about-link-arrow">↗</span>
+                        </a>
+
+
+                        <!-- SMALL DETAILS -->
+
+                        <div class="about-details">
+
+                            <div class="about-detail">
+                                <span class="detail-number">01</span>
+                                <span>THOUGHTFUL<br>HOSPITALITY</span>
+                            </div>
+
+                            <div class="about-detail">
+                                <span class="detail-number">02</span>
+                                <span>TIMELESS<br>DESIGN</span>
+                            </div>
+
+                            <div class="about-detail">
+                                <span class="detail-number">03</span>
+                                <span>MEANINGFUL<br>MOMENTS</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- RIGHT IMAGE COMPOSITION -->
+
+                    <div class="about-visual">
+
+                        <div class="about-main-image">
+
+                            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85"
+                                alt="Elegant Mediterranean boutique hotel interior">
+
+                            <div class="image-caption">
+                                <span>01 / THE ART OF LIVING</span>
+                                <span>ÉLORA, EST. 1986</span>
+                            </div>
+
+                        </div>
+
+
+                        <!-- SECONDARY IMAGE -->
+
+                        <div class="about-small-image">
+
+                            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=700&q=85"
+                                alt="Luxury Mediterranean villa surrounded by nature">
+
+                        </div>
+
+
+                        <!-- DECORATIVE SEAL -->
+
+                        <div class="about-seal">
+                            <span class="seal-star">✳</span>
+                            <span>STAY</span>
+                            <span>A LITTLE</span>
+                            <span>LONGER</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTTOM SIGNATURE -->
+
+                <div class="about-bottom">
+
+                    <span>AN INVITATION TO FEEL ELSEWHERE.</span>
+
+                    <span class="about-bottom-mark">É.</span>
+
+                    <span>MADE FOR THE MOMENTS THAT MATTER.</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+     ROOMS & SUITES
+================================= -->
+
+        <section class="rooms-section" id="rooms">
+
+            <div class="rooms-container">
+
+                <!-- SECTION INTRO -->
+
+                <div class="rooms-heading">
+
+                    <div>
+                        <span class="rooms-eyebrow">
+                            <span></span>
+                            YOUR PRIVATE SANCTUARY
+                        </span>
+
+                        <h2>
+                            Spaces to <em>slow down.</em>
+                        </h2>
+                    </div>
+
+                    <div class="rooms-intro">
+                        <p>
+                            Thoughtfully designed spaces where
+                            timeless elegance meets the comfort
+                            of feeling completely at home.
+                        </p>
+
+                        <span class="rooms-counter">03 SIGNATURE COLLECTIONS</span>
+                    </div>
+
+                </div>
+
+
+                <!-- MAIN ROOM SHOWCASE -->
+
+                <div class="room-showcase">
+
+                    <!-- FEATURED IMAGE -->
+
+                    <div class="room-featured">
+
+                        <div class="room-image-wrapper">
+
+                            <img id="featuredRoomImage"
+                                src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1600&q=90"
+                                alt="Élora deluxe Mediterranean suite">
+
+                            <div class="room-image-top">
+                                <span id="roomNumber">01 — 03</span>
+                                <span class="room-tag">ÉLORA COLLECTION</span>
+                            </div>
+
+                            <div class="room-image-bottom">
+                                <span>THE ART OF REST</span>
+                                <span>↗</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ROOM INFORMATION -->
+
+                    <div class="room-information">
+
+                        <div class="room-info-top">
+                            <span>THE ROOMS COLLECTION</span>
+                            <span class="room-decorative-star">✳</span>
+                        </div>
+
+
+                        <div class="room-details" id="roomDetails">
+
+                            <span class="room-category" id="roomCategory">
+                                SIGNATURE SUITE
+                            </span>
+
+                            <h3 id="roomTitle">
+                                The <em>Serenity</em><br>Suite.
+                            </h3>
+
+                            <p class="room-description" id="roomDescription">
+                                A quiet retreat with soft natural textures,
+                                generous living spaces and thoughtful
+                                details designed to make every moment
+                                feel effortless.
+                            </p>
+
+
+                            <!-- ROOM FEATURES -->
+
+                            <div class="room-features">
+
+                                <div>
+                                    <span class="feature-icon">⌂</span>
+                                    <span id="roomSize">48 m²</span>
+                                </div>
+
+                                <div>
+                                    <span class="feature-icon">♧</span>
+                                    <span id="roomView">Garden View</span>
+                                </div>
+
+                                <div>
+                                    <span class="feature-icon">♙</span>
+                                    <span id="roomGuests">2 Guests</span>
+                                </div>
+
+                            </div>
+
+
+                            <!-- PRICE -->
+
+                            <div class="room-price">
+                                <span>STARTING FROM</span>
+
+                                <div>
+                                    <strong id="roomPrice">€280</strong>
+                                    <span>/ NIGHT</span>
+                                </div>
+                            </div>
+
+
+                            <!-- ACTION -->
+
+                            <a href="#booking" class="room-book-link">
+                                RESERVE THIS SUITE
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+
+                        <!-- ROOM SELECTOR -->
+
+                        <div class="room-selector">
+
+                            <button class="room-option active" data-room="0">
+
+                                <span class="option-number">01</span>
+
+                                <span class="option-name">
+                                    Serenity Suite
+                                </span>
+
+                                <span class="option-arrow">↗</span>
+
+                            </button>
+
+
+                            <button class="room-option" data-room="1">
+
+                                <span class="option-number">02</span>
+
+                                <span class="option-name">
+                                    Mediterranean Residence
+                                </span>
+
+                                <span class="option-arrow">↗</span>
+
+                            </button>
+
+
+                            <button class="room-option" data-room="2">
+
+                                <span class="option-number">03</span>
+
+                                <span class="option-name">
+                                    The Grand Escape
+                                </span>
+
+                                <span class="option-arrow">↗</span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECTION FOOTER -->
+
+                <div class="rooms-footer">
+
+                    <span>EVERY ROOM TELLS A DIFFERENT STORY.</span>
+
+                    <a href="#booking">
+                        FIND YOUR PERFECT STAY
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+     EXPERIENCES & AMENITIES
+================================= -->
+
+        <section class="experiences-section" id="experiences">
+
+            <div class="experiences-container">
+
+                <!-- SECTION HEADER -->
+
+                <div class="experiences-header">
+
+                    <div class="experiences-heading">
+
+                        <span class="experience-eyebrow">
+                            <span></span>
+                            BEYOND THE ORDINARY
+                        </span>
+
+                        <h2>
+                            Little moments.<br>
+                            <em>Lasting memories.</em>
+                        </h2>
+
+                    </div>
+
+                    <div class="experiences-intro">
+
+                        <span class="intro-symbol">✳</span>
+
+                        <p>
+                            Some of the most beautiful things in life
+                            cannot be planned. At ÉLORA, we simply
+                            create the space for them to happen.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- EXPERIENCE EDITORIAL GRID -->
+
+                <div class="experiences-grid">
+
+                    <!-- LARGE WELLNESS EXPERIENCE -->
+
+                    <article class="experience-card experience-large">
+
+                        <div class="experience-image">
+
+                            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1500&q=90"
+                                alt="Luxury spa and wellness experience" loading="lazy">
+
+                            <div class="experience-overlay"></div>
+
+                            <span class="experience-number">01 / 04</span>
+
+                            <div class="experience-card-content">
+
+                                <span class="experience-category">
+                                    RESTORE YOURSELF
+                                </span>
+
+                                <h3>The Art of <em>Wellness.</em></h3>
+
+                                <p>
+                                    A world of calm, where every breath
+                                    brings you a little closer to yourself.
+                                </p>
+
+                                <a href="#booking" class="experience-link">
+                                    DISCOVER THE EXPERIENCE
+                                    <span>↗</span>
+                                </a>
+
+                            </div>
+
+                            <span class="experience-corner">É.</span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- DINING EXPERIENCE -->
+
+                    <article class="experience-card experience-small dining-card">
+
+                        <div class="experience-image">
+
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85"
+                                alt="Elegant Mediterranean fine dining" loading="lazy">
+
+                            <div class="experience-overlay"></div>
+
+                            <span class="experience-number">02 / 04</span>
+
+                            <div class="experience-card-content">
+
+                                <span class="experience-category">
+                                    TASTE THE MOMENT
+                                </span>
+
+                                <h3>Mediterranean <em>Dining.</em></h3>
+
+                                <p>
+                                    Beautiful ingredients, honest flavors
+                                    and evenings worth remembering.
+                                </p>
+
+                                <a href="#booking" class="experience-link">
+                                    DISCOVER MORE
+                                    <span>↗</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- POOL EXPERIENCE -->
+
+                    <article class="experience-card experience-small pool-card">
+
+                        <div class="experience-image">
+
+                            <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1000&q=85"
+                                alt="Mediterranean luxury swimming pool" loading="lazy">
+
+                            <div class="experience-overlay"></div>
+
+                            <span class="experience-number">03 / 04</span>
+
+                            <div class="experience-card-content">
+
+                                <span class="experience-category">
+                                    SLOW DOWN
+                                </span>
+
+                                <h3>Poolside <em>Living.</em></h3>
+
+                                <p>
+                                    Long afternoons, warm sunshine
+                                    and absolutely nowhere to be.
+                                </p>
+
+                                <a href="#booking" class="experience-link">
+                                    DISCOVER MORE
+                                    <span>↗</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CURATED ESCAPES -->
+
+                    <article class="experience-card experience-wide">
+
+                        <div class="experience-image">
+
+                            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1500&q=85"
+                                alt="Beautiful Mediterranean landscape and travel experience" loading="lazy">
+
+                            <div class="experience-overlay"></div>
+
+                            <span class="experience-number">04 / 04</span>
+
+                            <div class="experience-card-content">
+
+                                <span class="experience-category">
+                                    SEE THE WORLD DIFFERENTLY
+                                </span>
+
+                                <h3>Curated <em>Escapes.</em></h3>
+
+                                <p>
+                                    Discover hidden corners, local treasures
+                                    and the beauty beyond our doors.
+                                </p>
+
+                                <a href="#booking" class="experience-link">
+                                    EXPLORE THE POSSIBILITIES
+                                    <span>↗</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- SECTION FOOTER -->
+
+                <div class="experiences-footer">
+
+                    <div class="experiences-footer-left">
+                        <span class="footer-star">✳</span>
+                        <span>MADE FOR THE WAY YOU WANT TO FEEL.</span>
+                    </div>
+
+                    <a href="#booking" class="experiences-footer-link">
+                        MAKE YOUR STAY EXTRAORDINARY
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+     OUR PHILOSOPHY
+================================= -->
+
+        <section class="philosophy-section" id="philosophy">
+
+            <div class="philosophy-container">
+
+                <!-- TOP LABEL -->
+
+                <div class="philosophy-top">
+                    <span>04 — THE ÉLORA PHILOSOPHY</span>
+                    <span>A PLACE TO FEEL MORE.</span>
+                </div>
+
+
+                <!-- CINEMATIC IMAGE -->
+
+                <div class="philosophy-visual">
+
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=90"
+                        alt="Beautiful contemporary Mediterranean architecture" loading="lazy">
+
+                    <div class="philosophy-image-overlay"></div>
+
+                    <div class="philosophy-image-caption">
+                        <span>THE BEAUTY OF SIMPLICITY</span>
+                        <span>ÉLORA — A WAY OF LIVING</span>
+                    </div>
+
+                    <div class="philosophy-vertical">
+                        AN EXPERIENCE BEYOND EXPECTATIONS
+                    </div>
+
+                </div>
+
+
+                <!-- MAIN EDITORIAL STATEMENT -->
+
+                <div class="philosophy-content">
+
+                    <div class="philosophy-left">
+
+                        <span class="philosophy-eyebrow">
+                            OUR PHILOSOPHY
+                        </span>
+
+                        <h2>
+                            Luxury is not<br>
+                            what you <em>have.</em><br>
+                            It's what you <em>feel.</em>
+                        </h2>
+
+                        <div class="philosophy-signature">
+                            <span class="signature-line"></span>
+                            <span>THE ÉLORA BELIEF</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="philosophy-right">
+
+                        <span class="philosophy-symbol">“</span>
+
+                        <p class="philosophy-quote">
+                            We believe true luxury lives in the
+                            moments that ask nothing of you.
+                            The quiet mornings, the unhurried
+                            afternoons, and the feeling of
+                            being exactly where you belong.
+                        </p>
+
+                        <p class="philosophy-description">
+                            ÉLORA was imagined as more than a destination.
+                            It is an invitation to rediscover the beauty
+                            of slowing down, to appreciate thoughtful
+                            details and to create memories that stay
+                            long after the journey ends.
+                        </p>
+
+                        <div class="philosophy-author">
+                            <span class="author-initial">É.</span>
+
+                            <div>
+                                <span>THE ÉLORA TEAM</span>
+                                <small>HOSPITALITY, WITH HEART.</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTTOM SIGNATURE -->
+
+                <div class="philosophy-bottom">
+
+                    <span>LESS NOISE. MORE MEANING.</span>
+
+                    <div class="philosophy-bottom-center">
+                        <span>✳</span>
+                    </div>
+
+                    <span>ALWAYS A LITTLE MORE HUMAN.</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =================================
+     ÉLORA FOOTER
+================================= -->
+
+    <footer class="elora-footer" id="contact">
+
+        <div class="footer-container">
+
+            <!-- TOP FOOTER -->
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="#" class="footer-logo">ÉLORA<span>.</span></a>
+
+                    <p>
+                        A little escape from the ordinary.
+                        A place to slow down, reconnect
+                        and make beautiful memories.
+                    </p>
+
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Pinterest">PI</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                    </div>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>EXPLORE</h4>
+
+                    <a href="#home">Home</a>
+                    <a href="#hotel">Our Hotel</a>
+                    <a href="#rooms">Rooms & Suites</a>
+                    <a href="#experiences">Experiences</a>
+                    <a href="#philosophy">Our Philosophy</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>INFORMATION</h4>
+
+                    <a href="#contact">Contact Us</a>
+                    <a href="#booking">Reservations</a>
+                    <a href="#contact">Privacy Policy</a>
+                    <a href="#contact">Terms & Conditions</a>
+
+                </div>
+
+
+                <div class="footer-column footer-contact">
+
+                    <h4>GET IN TOUCH</h4>
+
+                    <a href="mailto:hello@elora.com">
+                        hello@elora.com
+                    </a>
+
+                    <a href="tel:+212500000000">
+                        +212 500 000 000
+                    </a>
+
+                    <p>
+                        Mediterranean Coast<br>
+                        Morocco
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- LARGE BRAND SIGNATURE -->
+
+            <div class="footer-big-logo">
+                ÉLORA<span>.</span>
+            </div>
+
+
+            <!-- BOTTOM FOOTER -->
+
+            <div class="footer-bottom">
+
+                <span>© 2026 ÉLORA. ALL RIGHTS RESERVED.</span>
+
+                <span>DESIGNED WITH INTENTION.</span>
+
+                <a href="#home" class="footer-back-top">
+                    BACK TO TOP ↑
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
