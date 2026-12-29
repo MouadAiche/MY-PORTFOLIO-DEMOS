@@ -516,7 +516,7 @@ body::-webkit-scrollbar {
 
 .inventory {
     background: #111111;
-    padding: 110px 8%;
+    padding: 20px;
     position: relative;
 }
 
@@ -879,10 +879,6 @@ body::-webkit-scrollbar {
 
 @media (max-width: 650px) {
 
-    .inventory {
-        padding: 75px 6%;
-    }
-
     .inventory-header {
         flex-direction: column;
         margin-bottom: 40px;
@@ -948,7 +944,7 @@ body::-webkit-scrollbar {
 
 .about {
     background: #151515;
-    padding: 120px 8%;
+    padding: 20px;
 }
 
 .about-container {
@@ -1204,10 +1200,6 @@ body::-webkit-scrollbar {
 
 @media (max-width: 768px) {
 
-    .about {
-        padding: 80px 6%;
-    }
-
     .about-container {
         grid-template-columns: 1fr;
         gap: 55px;
@@ -1306,7 +1298,7 @@ body::-webkit-scrollbar {
 
 .atelier {
     background: #111110;
-    padding: 100px 8% 80px;
+    padding: 20px;
     overflow: hidden;
     position: relative;
 }
@@ -1720,10 +1712,6 @@ body::-webkit-scrollbar {
 }
 
 @media (max-width: 700px) {
-
-    .atelier {
-        padding: 75px 6% 55px;
-    }
 
     .atelier-heading {
         flex-direction: column;
