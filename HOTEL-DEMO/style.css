@@ -1112,7 +1112,7 @@ body::-webkit-scrollbar {
 
 .about-section {
     position: relative;
-    padding: 115px 0 100px;
+    padding: 20px;
     overflow: hidden;
 
     background:
@@ -1473,10 +1473,6 @@ body::-webkit-scrollbar {
 
 @media (max-width: 760px) {
 
-    .about-section {
-        padding: 75px 0 65px;
-    }
-
     .about-container {
         width: 88%;
     }
@@ -1615,7 +1611,7 @@ body::-webkit-scrollbar {
 ========================================= */
 
 .rooms-section {
-    padding: 120px 0 105px;
+    padding: 20px;
     background: #f3e8e3;
     position: relative;
     overflow: hidden;
@@ -2095,10 +2091,6 @@ body::-webkit-scrollbar {
 
 @media (max-width: 760px) {
 
-    .rooms-section {
-        padding: 80px 0;
-    }
-
     .rooms-container {
         width: 88%;
     }
@@ -2216,7 +2208,7 @@ body::-webkit-scrollbar {
 ========================================= */
 
 .experiences-section {
-    padding: 125px 0 110px;
+    padding: 20px;
     background: #faf4f0;
     position: relative;
     overflow: hidden;
@@ -2631,10 +2623,6 @@ body::-webkit-scrollbar {
 
 @media (max-width: 760px) {
 
-    .experiences-section {
-        padding: 85px 0 75px;
-    }
-
     .experiences-container {
         width: 88%;
     }
@@ -2772,7 +2760,7 @@ body::-webkit-scrollbar {
 
 .philosophy-section {
     position: relative;
-    padding: 110px 0 100px;
+    padding: 20px;
     overflow: hidden;
 
     background:
@@ -3106,10 +3094,6 @@ body::-webkit-scrollbar {
 
 @media (max-width: 760px) {
 
-    .philosophy-section {
-        padding: 80px 0 70px;
-    }
-
     .philosophy-container {
         width: 88%;
     }
@@ -3233,7 +3217,7 @@ body::-webkit-scrollbar {
 
 .elora-footer {
     background: #ead8d2;
-    padding: 75px 0 25px;
+    padding: 20px;
     overflow: hidden;
 }
 
@@ -3416,10 +3400,6 @@ body::-webkit-scrollbar {
 
 
 @media (max-width: 600px) {
-
-    .elora-footer {
-        padding: 60px 0 22px;
-    }
 
     .footer-container {
         width: 88%;
