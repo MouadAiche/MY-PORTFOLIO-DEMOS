@@ -18,12 +18,15 @@ body {
 
 /* Hide scrollbar but keep scrolling enabled */
 html {
-    scrollbar-width: none; /* Firefox */
-    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
 }
 
 html::-webkit-scrollbar {
-    display: none; /* Chrome, Safari, Opera */
+    display: none;
+    /* Chrome, Safari, Opera */
 }
 
 body::-webkit-scrollbar {
@@ -1653,14 +1656,35 @@ body::-webkit-scrollbar {
     color: #c7a56b;
 }
 
+/* SOCIAL ICONS */
+
 .atelier-social div {
     display: flex;
+    align-items: center;
     gap: 15px;
 }
 
 .atelier-social div a {
     color: #c7a56b;
-    font-size: 10px;
+    font-size: 16px;
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(199, 165, 107, 0.25);
+    border-radius: 50%;
+
+    transition: all 0.3s ease;
+}
+
+.atelier-social div a:hover {
+    color: #111110;
+    background: #c7a56b;
+    border-color: #c7a56b;
+    transform: translateY(-4px);
 }
 
 /* =========================================
